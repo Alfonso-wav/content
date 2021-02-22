@@ -31,7 +31,7 @@ But with React the solution is not that simple; the only way to keep data that m
 
 A controlled input is just another input with the difference that the value of it is in sync with the state of a component, something like this:
 
-```
+```jsx
 const AnyComponent = () => {
     const [inputValue, setInputValue ] = useState('');
     
@@ -55,7 +55,7 @@ Also, a controlled input gives you many additional benefits like immediate acces
 Once your controlled input is ready, the validations are simple because now you have the `inputValue` variable at your disposal; for example, if you want to validate that the input is not empty when a button is clicked, you can do something like this:
 
 
-```
+```jsx
 const AnyComponent = () => {
     const [inputValue, setInputValue ] = useState('');
     
